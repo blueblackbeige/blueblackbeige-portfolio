@@ -3,8 +3,7 @@
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import ScrollReveal from "./ScrollReveal";
-import Turnstile from "./Turnstile";
-import { useRef, useState } from "react";
+import { useState } from "react";
 import { sendGAEvent } from "@next/third-parties/google";
 import { trackMetaPixelEvent } from "@/lib/meta-pixel";
 
@@ -15,84 +14,34 @@ export default function CTASection() {
     service: "Strategy & Branding",
     message: ""
   });
-  const [website, setWebsite] = useState("");
-  const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [formStatus, setFormStatus] = useState("");
-  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
-  const formStartedAt = useRef(Date.now());
 
-  const openEmailFallback = () => {
-    const subject = encodeURIComponent(`Project enquiry from ${formData.name || "website visitor"}`);
-    const body = encodeURIComponent([
-      `Name: ${formData.name}`,
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+
+    const text = [
+      `Hi! I'm ${formData.name}.`,
       `Email: ${formData.email}`,
       `Interested in: ${formData.service}`,
       "",
       formData.message,
-    ].join("\n"));
-    window.location.href = `mailto:alok@blueblackbeige.in?subject=${subject}&body=${body}`;
-  };
+    ].join("\n");
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setFormStatus("");
-
-    if (!turnstileToken) {
-      setFormStatus("Please complete the security check before sending your enquiry.");
-      return;
+    if (process.env.NEXT_PUBLIC_GA_ID) {
+      sendGAEvent("event", "whatsapp_enquiry_handoff", {
+        service: formData.service,
+        method: "whatsapp",
+      });
     }
+    trackMetaPixelEvent("Lead", {
+      content_name: formData.service,
+      content_category: "Project enquiry",
+    });
 
-    setIsSubmitting(true);
-
-    try {
-      const request = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        credentials: "same-origin",
-        body: JSON.stringify({
-          ...formData,
-          website,
-          turnstileToken,
-          formStartedAt: formStartedAt.current,
-        }),
-      });
-      const result = (await request.json()) as { error?: string; success?: boolean };
-
-      if (!request.ok || !result.success) {
-        throw new Error(result.error || "We could not send your enquiry. Please try again.");
-      }
-
-      if (process.env.NEXT_PUBLIC_GA_ID) {
-        sendGAEvent("event", "contact_form_submit", { service: formData.service, method: "secure_form" });
-      }
-      trackMetaPixelEvent("Lead", {
-        content_name: formData.service,
-        content_category: "Project enquiry",
-      });
-      setFormData({
-        name: "",
-        email: "",
-        service: "Strategy & Branding",
-        message: "",
-      });
-      formStartedAt.current = Date.now();
-      setTurnstileToken(null);
-      setTurnstileResetKey((current) => current + 1);
-      setFormStatus("Thanks — your enquiry has been sent. We’ll be in touch soon.");
-    } catch (error) {
-      setTurnstileToken(null);
-      setTurnstileResetKey((current) => current + 1);
-      const message = error instanceof Error ? error.message : "We could not send your enquiry. Please try again.";
-      if (message.includes("contact service")) {
-        setFormStatus("Your email app should open with the enquiry details. If it does not, email alok@blueblackbeige.in directly.");
-        openEmailFallback();
-      } else {
-        setFormStatus(message);
-      }
-    } finally {
-      setIsSubmitting(false);
-    }
+    window.open(
+      `https://wa.me/919288182862?text=${encodeURIComponent(text)}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
   };
 
   return (
@@ -172,22 +121,10 @@ export default function CTASection() {
                 Project Enquiry
               </h3>
               <p className="text-sm text-text-secondary mb-6 lg:mb-8">
-                Send us your project details and we&apos;ll get back to you shortly.
+                Submit this form to instantly connect with us on WhatsApp.
               </p>
               
               <form onSubmit={handleSubmit} className="space-y-4">
-                <div className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden" aria-hidden="true">
-                  <label htmlFor="enquiry-website">Website</label>
-                  <input
-                    id="enquiry-website"
-                    name="website"
-                    type="text"
-                    tabIndex={-1}
-                    autoComplete="off"
-                    value={website}
-                    onChange={(e) => setWebsite(e.target.value)}
-                  />
-                </div>
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5 text-left">
                     <label htmlFor="enquiry-name" className="text-xs font-medium text-text-secondary ml-1">Name</label>
@@ -250,27 +187,13 @@ export default function CTASection() {
                   />
                 </div>
 
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <Turnstile onToken={setTurnstileToken} resetKey={turnstileResetKey} />
-                  <a href="mailto:alok@blueblackbeige.in" className="text-xs text-text-secondary underline decoration-white/20 underline-offset-4 transition-colors hover:text-white">Prefer email? alok@blueblackbeige.in</a>
-                </div>
-
-                {formStatus ? (
-                  <p
-                    className={formStatus.startsWith("Thanks") ? "text-sm text-emerald-300" : "text-sm text-red-300"}
-                    role="status"
-                    aria-live="polite"
-                  >
-                    {formStatus}
-                  </p>
-                ) : null}
+                <a href="mailto:alok@blueblackbeige.in" className="block text-xs text-text-secondary underline decoration-white/20 underline-offset-4 transition-colors hover:text-white">Prefer email? alok@blueblackbeige.in</a>
 
                 <button
                   type="submit"
-                  disabled={isSubmitting || !turnstileToken}
-                  className="group flex w-full items-center justify-center gap-3 rounded-xl bg-[#25D366] px-8 py-3.5 text-sm font-semibold tracking-wide text-white transition-all duration-300 hover:bg-[#20b858] hover:shadow-[0_0_30px_rgba(37,211,102,0.3)] disabled:cursor-not-allowed disabled:opacity-60"
+                  className="group flex w-full items-center justify-center gap-3 rounded-xl bg-[#25D366] px-8 py-3.5 text-sm font-semibold tracking-wide text-white transition-all duration-300 hover:bg-[#20b858] hover:shadow-[0_0_30px_rgba(37,211,102,0.3)]"
                 >
-                  {isSubmitting ? "Sending…" : "Send Enquiry"}
+                  Send via WhatsApp
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </button>
               </form>
