@@ -11,8 +11,8 @@ const services = [
   {
     number: "01",
     title: "Strategy & Branding",
-    image: "https://images.pexels.com/photos/7580637/pexels-photo-7580637.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    imageAlt: "Indian professionals collaborating in a modern office meeting",
+    image: "https://images.pexels.com/photos/31786661/pexels-photo-31786661.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Professionals collaborating around a laptop in an Ahmedabad office",
     tagline: "Define before you design.",
     description:
       "We build strong foundations through deep discovery, market positioning and brand identity systems that make your business immediately recognisable and deeply trusted.",
@@ -22,8 +22,8 @@ const services = [
   {
     number: "02",
     title: "Digital Experience",
-    image: "https://images.pexels.com/photos/4308105/pexels-photo-4308105.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    imageAlt: "Indian colleagues collaborating around a laptop in an office",
+    image: "https://images.pexels.com/photos/18067562/pexels-photo-18067562.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "South Asian women collaborating around a laptop in a Jaipur office",
     tagline: "Design that moves people.",
     description:
       "Human-centred UI/UX crafted to guide users through experiences that feel effortless. Every screen is designed to reduce friction and drive meaningful action.",
@@ -33,8 +33,8 @@ const services = [
   {
     number: "03",
     title: "Website Development",
-    image: "https://images.pexels.com/photos/4307821/pexels-photo-4307821.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    imageAlt: "Indian professional working on a laptop",
+    image: "https://images.pexels.com/photos/37085303/pexels-photo-37085303.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Laptop displaying a code editor in an Indian urban workspace",
     tagline: "Built to evolve.",
     description:
       "As a website development company in Patna, we build high-performance websites with modern stacks, technical SEO and room to scale.",
@@ -44,8 +44,8 @@ const services = [
   {
     number: "04",
     title: "App Development",
-    image: "https://images.pexels.com/photos/6392978/pexels-photo-6392978.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    imageAlt: "Indian woman working on a laptop in a bright workspace",
+    image: "https://images.pexels.com/photos/8171308/pexels-photo-8171308.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Smartphone and laptop beside a coding screen in an Indian tech workspace",
     tagline: "Build beyond the browser.",
     description:
       "As an app development company in Patna, we create useful mobile and web app experiences with clear journeys, purposeful interactions and reliable delivery.",
@@ -55,8 +55,8 @@ const services = [
   {
     number: "05",
     title: "Search Engine Optimization (SEO)",
-    image: "https://images.pexels.com/photos/4308103/pexels-photo-4308103.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    imageAlt: "Indian professionals reviewing a business project on a laptop",
+    image: "https://images.pexels.com/photos/3861957/pexels-photo-3861957.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Laptop displaying an analytics growth graph",
     tagline: "Launch is just the beginning.",
     description:
       "Our SEO services in Patna combine technical improvements, useful content and measurement to build sustainable organic visibility.",
@@ -66,8 +66,8 @@ const services = [
   {
     number: "06",
     title: "Digital Marketing",
-    image: "https://images.pexels.com/photos/18067562/pexels-photo-18067562.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    imageAlt: "South Asian women collaborating around a laptop in a Jaipur office",
+    image: "https://images.pexels.com/photos/221179/pexels-photo-221179.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Smartphone showing social media apps beside a laptop",
     tagline: "Drive measurable growth.",
     description:
       "Our digital marketing services in Patna connect SEO, Google Ads/PPC, email campaigns and reporting to clear audience and business goals.",
@@ -77,8 +77,8 @@ const services = [
   {
     number: "07",
     title: "Performance Marketing",
-    image: "https://images.pexels.com/photos/4307866/pexels-photo-4307866.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    imageAlt: "Indian professionals collaborating on a laptop project",
+    image: "https://images.pexels.com/photos/34069/pexels-photo-34069.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imageAlt: "Laptop displaying an analytics dashboard with charts and graphs",
     tagline: "Turn activity into outcomes.",
     description:
       "As a performance marketing agency in Patna, we connect campaigns, creative and conversion tracking to the outcomes that matter to your business.",
