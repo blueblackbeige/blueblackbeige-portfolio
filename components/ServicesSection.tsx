@@ -11,8 +11,8 @@ const services = [
   {
     number: "01",
     title: "Strategy & Branding",
-    image: "/images/services/branding.webp",
-    imageAlt: "Sculptural brand materials, stationery and cobalt colour swatches",
+    image: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=85",
+    imageAlt: "Team collaborating around a desk in a modern office",
     tagline: "Define before you design.",
     description:
       "We build strong foundations through deep discovery, market positioning and brand identity systems that make your business immediately recognisable and deeply trusted.",
@@ -22,8 +22,8 @@ const services = [
   {
     number: "02",
     title: "Digital Experience",
-    image: "/images/services/digital-experience.webp",
-    imageAlt: "Layered glass interface panels with tactile controls",
+    image: "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=85",
+    imageAlt: "Designer working on a laptop in a bright office",
     tagline: "Design that moves people.",
     description:
       "Human-centred UI/UX crafted to guide users through experiences that feel effortless. Every screen is designed to reduce friction and drive meaningful action.",
@@ -33,8 +33,8 @@ const services = [
   {
     number: "03",
     title: "Website Development",
-    image: "/images/services/web-development.webp",
-    imageAlt: "Modular browser architecture built from blue and ivory blocks",
+    image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=85",
+    imageAlt: "Developer writing code on a laptop screen",
     tagline: "Built to evolve.",
     description:
       "As a website development company in Patna, we build high-performance websites with modern stacks, technical SEO and room to scale.",
@@ -44,8 +44,8 @@ const services = [
   {
     number: "04",
     title: "App Development",
-    image: "/images/services/motion-interaction.webp",
-    imageAlt: "A flowing blue ribbon moving through sculptural metal rings",
+    image: "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=85",
+    imageAlt: "Mobile app interface shown on a smartphone",
     tagline: "Build beyond the browser.",
     description:
       "As an app development company in Patna, we create useful mobile and web app experiences with clear journeys, purposeful interactions and reliable delivery.",
@@ -55,8 +55,8 @@ const services = [
   {
     number: "05",
     title: "Search Engine Optimization (SEO)",
-    image: "/images/services/growth-optimisation.webp",
-    imageAlt: "Rising sculptural columns and a glass magnifying lens",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85",
+    imageAlt: "Analytics dashboard displayed on a laptop",
     tagline: "Launch is just the beginning.",
     description:
       "Our SEO services in Patna combine technical improvements, useful content and measurement to build sustainable organic visibility.",
@@ -66,8 +66,8 @@ const services = [
   {
     number: "06",
     title: "Digital Marketing",
-    image: "/images/services/digital-marketing.webp",
-    imageAlt: "A cobalt megaphone surrounded by abstract campaign panels",
+    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85",
+    imageAlt: "Marketing team collaborating around a laptop",
     tagline: "Drive measurable growth.",
     description:
       "Our digital marketing services in Patna connect SEO, Google Ads/PPC, email campaigns and reporting to clear audience and business goals.",
@@ -77,8 +77,8 @@ const services = [
   {
     number: "07",
     title: "Performance Marketing",
-    image: "/images/services/social-media.webp",
-    imageAlt: "Connected speech bubbles and a glass phone frame",
+    image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=85",
+    imageAlt: "Team reviewing campaign performance on a laptop",
     tagline: "Turn activity into outcomes.",
     description:
       "As a performance marketing agency in Patna, we connect campaigns, creative and conversion tracking to the outcomes that matter to your business.",
