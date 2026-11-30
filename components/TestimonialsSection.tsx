@@ -23,13 +23,13 @@ export default function TestimonialsSection() {
         </ScrollReveal>
 
         <div className="grid md:grid-cols-2 gap-5">
-          <Link href="/work#fixnear" className="luxury-border rounded-3xl p-7 sm:p-9 bg-bg-secondary/20 hover:bg-bg-secondary/40 transition-colors">
+          <Link href="/work#fixnear" className="glass-card rounded-3xl p-7 sm:p-9">
             <p className="text-xs tracking-[0.2em] text-accent-blue uppercase mb-4">Home services · Website</p>
             <h3 className="text-2xl font-serif text-white mb-3">FixNear</h3>
             <p className="text-sm leading-relaxed text-text-secondary">A service website that brings household repair options together with clear service choices and booking calls to action.</p>
             <span className="mt-6 inline-block text-sm text-white">View selected work →</span>
           </Link>
-          <Link href="/work#aurum" className="luxury-border rounded-3xl p-7 sm:p-9 bg-bg-secondary/20 hover:bg-bg-secondary/40 transition-colors">
+          <Link href="/work#aurum" className="glass-card rounded-3xl p-7 sm:p-9">
             <p className="text-xs tracking-[0.2em] text-accent-blue uppercase mb-4">Restaurant · Website</p>
             <h3 className="text-2xl font-serif text-white mb-3">AURUM</h3>
             <p className="text-sm leading-relaxed text-text-secondary">A restaurant website presenting its menu, private dining and table reservation journey through atmospheric photography.</p>

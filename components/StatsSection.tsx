@@ -13,7 +13,7 @@ export default function StatsSection() {
       <div className="h-px bg-gradient-to-r from-transparent via-white/[0.06] to-transparent" />
 
       <div className="max-w-[1440px] mx-auto section-padding">
-        <div className="grid grid-cols-2 lg:grid-cols-4">
+        <div className="glass-surface grid grid-cols-2 lg:grid-cols-4 overflow-hidden rounded-2xl">
           {stats.map((stat, i) => (
             <ScrollReveal key={stat.label} delay={i * 0.08}>
               <div

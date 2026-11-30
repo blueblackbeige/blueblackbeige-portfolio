@@ -61,7 +61,7 @@ export default function HomeLocalSeoSection() {
             {questions.map(({ question, answer }) => (
               <article
                 key={question}
-                className="rounded-2xl border border-border-subtle bg-bg-secondary/20 p-6 sm:p-7"
+                className="glass-card rounded-2xl p-6 sm:p-7"
               >
                 <h3 className="font-serif text-xl font-medium leading-snug text-white">
                   {question}

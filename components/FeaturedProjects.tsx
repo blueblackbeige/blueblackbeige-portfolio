@@ -45,7 +45,7 @@ export default function FeaturedProjects() {
             <ScrollReveal key={item.image} delay={i * 0.08} className="h-full">
               <Link
                 href={`/work#${item.title.toLowerCase().replaceAll(" ", "-")}`}
-                className="group relative block h-full rounded-2xl overflow-hidden border border-white/[0.06] bg-bg-secondary/20 hover:border-white/20 transition-all duration-500"
+                className="glass-card group relative block h-full rounded-2xl overflow-hidden"
               >
                 <div className="relative aspect-[2/1] bg-white/5 overflow-hidden">
                   <Image
@@ -78,7 +78,7 @@ export default function FeaturedProjects() {
           <div className="flex justify-center">
             <Link
               href="/work"
-              className="group inline-flex items-center gap-3 px-7 py-3.5 border border-white/15 rounded-full text-sm font-medium text-white hover:border-white/30 hover:bg-white/5 transition-all duration-300"
+              className="glass-button group inline-flex items-center gap-3 px-7 py-3.5 rounded-full text-sm font-medium text-white transition-all duration-300"
             >
               View Full Portfolio
               <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />

@@ -219,7 +219,7 @@ export default function HeroSection() {
             </a>
             <a
               href="#services"
-              className="group flex items-center justify-center gap-3 w-full sm:w-auto px-6 py-3.5 lg:py-3.5 lg:px-7 border border-white/15 rounded-full text-sm font-medium tracking-wide text-white hover:border-white/30 hover:bg-white/5 transition-all duration-300"
+              className="glass-button group flex items-center justify-center gap-3 w-full sm:w-auto px-6 py-3.5 lg:py-3.5 lg:px-7 rounded-full text-sm font-medium tracking-wide text-white transition-all duration-300"
             >
               Explore Services
               <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />

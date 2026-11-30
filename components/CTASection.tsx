@@ -116,7 +116,7 @@ export default function CTASection() {
 
           {/* Right: Contact Form */}
           <ScrollReveal delay={0.2}>
-            <div className="luxury-border rounded-2xl p-6 sm:p-8 lg:p-10 bg-bg-secondary/30 backdrop-blur-sm h-full flex flex-col justify-center">
+            <div className="glass-surface rounded-2xl p-6 sm:p-8 lg:p-10 h-full flex flex-col justify-center">
               <h3 className="text-xl lg:text-2xl font-serif font-medium text-white mb-2">
                 Project Enquiry
               </h3>

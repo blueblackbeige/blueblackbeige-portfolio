@@ -52,13 +52,17 @@ export default function Navbar() {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-          scrolled
-            ? "glass-strong border-b border-border-subtle"
-            : "bg-transparent"
+          scrolled ? "px-3 sm:px-6 md:px-12 lg:px-20 xl:px-28 pt-3 lg:pt-4" : "bg-transparent"
         }`}
       >
         {/* Fixed height navbar - everything vertically centered inside */}
-        <div className="max-w-[1440px] mx-auto section-padding h-[72px] flex items-center justify-between">
+        <div
+          className={`h-[72px] flex items-center justify-between ${
+            scrolled
+              ? "glass-strong max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 rounded-[1.25rem]"
+              : "max-w-[1440px] mx-auto section-padding"
+          }`}
+        >
 
           {/* Logo */}
           <Link
@@ -109,7 +113,7 @@ export default function Navbar() {
           {/* CTA Button - Desktop */}
           <Link
             href="/#contact"
-            className="hidden lg:flex items-center gap-2 px-5 py-2.5 border border-white/20 rounded-full text-sm font-medium tracking-wide hover:border-white/40 hover:bg-white/5 transition-all duration-300 group shrink-0"
+            className="glass-button hidden lg:flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium tracking-wide transition-all duration-300 group shrink-0"
           >
             Let&apos;s Talk
             <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -118,7 +122,7 @@ export default function Navbar() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden p-2 text-white flex items-center"
+            className="glass-button lg:hidden h-10 w-10 rounded-full text-white flex items-center justify-center"
             aria-label="Toggle menu"
           >
             {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -134,7 +138,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-40 bg-bg-primary/98 backdrop-blur-xl pt-20 sm:pt-24 px-8 pb-10 overflow-y-auto"
+            className="glass-strong fixed inset-0 z-40 pt-20 sm:pt-24 px-8 pb-10 overflow-y-auto"
           >
             <div className="flex flex-col gap-4 sm:gap-6">
               {navLinks.map((link, i) => (
@@ -161,7 +165,7 @@ export default function Navbar() {
               <Link
                 href="/#contact"
                 onClick={() => setMobileOpen(false)}
-                className="mt-4 flex items-center gap-2 px-6 py-3 border border-white/20 rounded-full text-lg font-medium w-fit"
+                className="glass-button mt-4 flex items-center gap-2 px-6 py-3 rounded-full text-lg font-medium w-fit"
               >
                 <motion.div
                   initial={{ opacity: 0, x: -20 }}

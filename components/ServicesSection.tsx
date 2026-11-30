@@ -92,9 +92,11 @@ export default function ServicesSection() {
   const reducedMotion = useReducedMotion();
 
   return (
-    <section id="services" className="relative py-20 lg:py-36 scroll-mt-24">
+    <section id="services" className="relative py-20 lg:py-36 scroll-mt-24 overflow-hidden">
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-border-subtle to-transparent" />
-      <div className="max-w-[1440px] mx-auto section-padding">
+      <div aria-hidden="true" className="pointer-events-none absolute top-1/3 -left-48 h-96 w-96 rounded-full bg-accent-blue/[0.07] blur-[140px]" />
+      <div aria-hidden="true" className="pointer-events-none absolute bottom-0 -right-40 h-80 w-80 rounded-full bg-accent-beige/[0.05] blur-[130px]" />
+      <div className="relative z-10 max-w-[1440px] mx-auto section-padding">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 lg:mb-16">
           <ScrollReveal>
             <span className="text-xs tracking-[0.3em] text-accent-blue font-semibold uppercase mb-5 block">
@@ -119,7 +121,7 @@ export default function ServicesSection() {
           </ScrollReveal>
         </div>
 
-        <div className="border-t border-white/10">
+        <div className="space-y-5">
           {services.map((service, i) => {
             const isActive = active === i;
             const Icon = service.icon;
@@ -129,7 +131,7 @@ export default function ServicesSection() {
 
             return (
               <ScrollReveal key={service.number}>
-                <article className="grid md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.5fr)] gap-6 md:gap-10 lg:gap-14 py-8 lg:py-10 border-b border-white/10">
+                <article className="glass-card grid rounded-2xl p-4 sm:p-5 lg:p-6 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.5fr)] gap-6 md:gap-10 lg:gap-14">
                   <div className="relative aspect-[3/2] self-start overflow-hidden rounded-2xl border border-white/10 bg-[#101114]">
                     <Image
                       src={service.image}

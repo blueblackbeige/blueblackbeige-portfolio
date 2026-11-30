@@ -119,7 +119,7 @@ export default function AboutSection() {
               ].map((item) => (
                 <div
                   key={item.label}
-                  className="flex items-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 sm:py-2.5 rounded-full bg-bg-primary/70 backdrop-blur-md border border-white/10"
+                  className="glass flex items-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 sm:py-2.5 rounded-full border border-white/10"
                 >
                   <span className="text-xs sm:text-sm font-semibold text-white">
                     {item.value}
@@ -145,7 +145,7 @@ export default function AboutSection() {
             <div className="grid sm:grid-cols-3 gap-5">
               {values.map((v, i) => (
                 <ScrollReveal key={v.title} delay={i * 0.1}>
-                  <div className="group luxury-border rounded-xl p-6 bg-bg-secondary/20 hover:bg-bg-secondary/40 hover:border-accent-blue/15 transition-all duration-500 h-full">
+                  <div className="glass-card group rounded-xl p-6 h-full">
                     <v.icon
                       className="w-6 h-6 text-accent-blue/50 group-hover:text-accent-blue/80 mb-4 transition-colors"
                       strokeWidth={1.5}
@@ -172,7 +172,7 @@ export default function AboutSection() {
                 {team.map((member) => (
                   <div
                     key={member.name}
-                    className="flex items-center gap-4 luxury-border rounded-xl p-4 bg-bg-secondary/20 hover:bg-bg-secondary/40 transition-all duration-300"
+                    className="glass-card flex items-center gap-4 rounded-xl p-4"
                   >
                     <div className="w-10 h-10 rounded-full bg-gradient-to-br from-accent-blue/30 to-accent-beige/30 flex items-center justify-center flex-shrink-0">
                       <span className="text-xs font-semibold text-white">
