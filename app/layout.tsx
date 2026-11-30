@@ -36,6 +36,7 @@ export const metadata: Metadata = {
 const organizationJsonLd = {
   "@context": "https://schema.org", "@type": "Organization", "@id": "https://blueblackbeige.in/#organization",
   name: "Blue Black Beige", url: "https://blueblackbeige.in/", logo: "https://blueblackbeige.in/logo.png",
+  description: "Digital marketing agency in Patna offering website development, app development, SEO and performance marketing services across Bihar.",
   email: "nayan@blueblackbeige.in", telephone: "+91-92881-82862",
   address: { "@type": "PostalAddress", addressLocality: "Patna", addressRegion: "Bihar", addressCountry: "IN" },
   areaServed: [

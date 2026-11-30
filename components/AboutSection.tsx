@@ -62,12 +62,7 @@ export default function AboutSection() {
                 Who We Are
               </span>
               <h2 className="text-4xl lg:text-5xl xl:text-[3.5rem] font-serif font-medium leading-[1.1] tracking-tight">
-                A studio built for
-                <br />
-                <em className="italic text-accent-beige not-italic">
-                  ambitious
-                </em>{" "}
-                brands
+                Your Digital Marketing &amp; Technology Partner in Patna
                 <span className="text-accent-blue">.</span>
               </h2>
             </div>
@@ -76,10 +71,7 @@ export default function AboutSection() {
           <ScrollReveal delay={0.15}>
             <div className="space-y-4 lg:max-w-lg">
               <p className="text-text-secondary text-base leading-relaxed">
-                Blue Black Beige is an AI-powered digital studio based in
-                Patna, India. We work with founders, startups and established
-                brands across the country to plan and create digital products,
-                websites and marketing experiences.
+                Blue Black Beige is a digital marketing company in Patna providing technology and marketing solutions to businesses across Bihar. We help businesses build their online presence, reach more customers and generate meaningful enquiries.
               </p>
               <p className="text-text-secondary text-base leading-relaxed">
                 Our process brings strategy, design, development and marketing

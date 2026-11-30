@@ -4,7 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Plus, Target, Layout, Code2, Waves, TrendingUp, Megaphone, Share2 } from "lucide-react";
+import { ArrowUpRight, Plus, Target, Layout, Code2, Waves, TrendingUp, Megaphone, BarChart3 } from "lucide-react";
 import ScrollReveal from "./ScrollReveal";
 
 const services = [
@@ -32,34 +32,34 @@ const services = [
   },
   {
     number: "03",
-    title: "Web Development",
+    title: "Website Development",
     image: "/images/services/web-development.webp",
     imageAlt: "Modular browser architecture built from blue and ivory blocks",
     tagline: "Built to evolve.",
     description:
-      "We engineer high-performance web products using Next.js, React and modern stacks, optimised for speed, SEO and scale from day one.",
+      "As a website development company in Patna, we build high-performance websites with modern stacks, technical SEO and room to scale.",
     icon: Code2,
     deliverables: ["Next.js / React", "CMS Integration", "API Development", "Performance Optimisation", "QA & Testing"],
   },
   {
     number: "04",
-    title: "Motion & Interaction",
+    title: "App Development",
     image: "/images/services/motion-interaction.webp",
     imageAlt: "A flowing blue ribbon moving through sculptural metal rings",
-    tagline: "Animation that earns attention.",
+    tagline: "Build beyond the browser.",
     description:
-      "Purposeful motion design that brings interfaces to life, from micro-interactions to full page transitions, creating moments that elevate your brand story.",
+      "As an app development company in Patna, we create useful mobile and web app experiences with clear journeys, purposeful interactions and reliable delivery.",
     icon: Waves,
-    deliverables: ["Micro-interactions", "Page Transitions", "Scroll Animations", "Lottie / SVG", "Video Direction"],
+    deliverables: ["Product Discovery", "UX / UI Design", "Mobile App Development", "Web App Development", "QA & Launch"],
   },
   {
     number: "05",
-    title: "Growth & Optimisation",
+    title: "Search Engine Optimization (SEO)",
     image: "/images/services/growth-optimisation.webp",
     imageAlt: "Rising sculptural columns and a glass magnifying lens",
     tagline: "Launch is just the beginning.",
     description:
-      "Data-driven SEO, conversion rate optimisation and marketing infrastructure that turns traffic into revenue and keeps compounding over time.",
+      "Our SEO services in Patna combine technical improvements, useful content and measurement to build sustainable organic visibility.",
     icon: TrendingUp,
     deliverables: ["Technical SEO", "CRO Audits", "Analytics Setup", "A/B Testing", "Growth Strategy"],
   },
@@ -70,20 +70,20 @@ const services = [
     imageAlt: "A cobalt megaphone surrounded by abstract campaign panels",
     tagline: "Drive measurable growth.",
     description:
-      "Connect SEO, Google Ads/PPC, email campaigns and performance reporting to clear audience and business goals.",
+      "Our digital marketing services in Patna connect SEO, Google Ads/PPC, email campaigns and reporting to clear audience and business goals.",
     icon: Megaphone,
-    deliverables: ["Technical SEO", "Google Ads / PPC", "Email Marketing", "Performance Analytics", "Conversion Tracking"],
+    deliverables: ["Technical SEO", "Google Ads / PPC", "Social Media Marketing", "Email Marketing", "Performance Analytics"],
   },
   {
     number: "07",
-    title: "Social Media Marketing",
+    title: "Performance Marketing",
     image: "/images/services/social-media.webp",
     imageAlt: "Connected speech bubbles and a glass phone frame",
-    tagline: "Build vibrant communities.",
+    tagline: "Turn activity into outcomes.",
     description:
-      "Social strategy, short-form content, community management and analytics shaped around your audience and capacity.",
-    icon: Share2,
-    deliverables: ["Content Strategy", "Reels & Post Production", "Community Management", "Social Analytics", "Influencer Partnerships"],
+      "As a performance marketing agency in Patna, we connect campaigns, creative and conversion tracking to the outcomes that matter to your business.",
+    icon: BarChart3,
+    deliverables: ["Campaign Strategy", "Paid Media Management", "Creative Testing", "Conversion Tracking", "Performance Reporting"],
   },
 ];
 
@@ -101,8 +101,9 @@ export default function ServicesSection() {
               What We Do
             </span>
             <h2 className="text-4xl lg:text-6xl font-serif font-medium leading-[1.05]">
-              End-to-end digital<br />
-              <span className="text-accent-beige">craftsmanship</span>
+              Our Digital Marketing &amp; Development
+              <br />
+              <span className="text-accent-beige">Services in Patna</span>
               <span className="text-accent-blue">.</span>
             </h2>
           </ScrollReveal>

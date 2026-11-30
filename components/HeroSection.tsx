@@ -189,8 +189,7 @@ export default function HeroSection() {
             transition={{ delay: 0.5, duration: 0.8, ease: "easeOut" }}
             className="text-[1.7rem] xs:text-[1.9rem] sm:text-5xl md:text-6xl lg:text-[4.2rem] xl:text-7xl font-serif font-medium leading-[1.15] sm:leading-[1.1] tracking-tight mb-5 lg:mb-8"
           >
-            Web design and digital growth <br />
-            <em className="gradient-text not-italic font-serif italic">for ambitious brands</em>
+            Digital Marketing, Web &amp; App Development Agency in Patna
             <span className="text-accent-blue">.</span>
           </motion.h1>
 
@@ -201,9 +200,7 @@ export default function HeroSection() {
             transition={{ delay: 0.7, duration: 0.6 }}
             className="text-text-secondary text-sm md:text-lg leading-relaxed max-w-lg mb-7 lg:mb-10"
           >
-            Based in Patna, India and working with businesses across the country, we combine strategy, design, digital marketing, and technology
-            <br className="hidden md:block" />
-            to create and grow intelligent digital products for ambitious brands.
+            Blue Black Beige is a digital marketing agency in Patna helping businesses across Bihar grow through website development, mobile apps, SEO and performance marketing.
           </motion.p>
 
           {/* Buttons */}
